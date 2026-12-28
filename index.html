@@ -7,6 +7,7 @@
 <meta name="description" content="فروش مغازه ۶ دهنه سه نبش، بر خیابان آزادی، تقاطع شادمان. ۱۰۰ متر همکف و ۵۰ متر بالکن.">
 <meta property="og:title" content="فروش مغازه ۶ دهنه سه نبش">
 <meta property="og:description" content="بر خیابان آزادی، تقاطع شادمان">
+<meta property="og:image" content="https://aghaye-tejari.github.io/corner.jpg">
 <meta name="theme-color" content="#ffd200">
 <link rel="icon" href="logo.svg">
 <style>
@@ -45,8 +46,9 @@ h2{font-size:25px;line-height:1.6;margin-bottom:14px}
 .rail button{flex:0 0 min(80vw,460px);scroll-snap-align:center;border:0;padding:0;background:none;cursor:zoom-in;text-align:right}
 .rail img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#e9ecf3}
 .rail span{display:block;font-size:15px;padding-top:8px;font-weight:500}
-.films{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.films video{width:100%;max-height:76vh;background:var(--navy);display:block}
+.films{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,330px))}
+.films video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--navy);display:block}
+.films p{font-size:15px;font-weight:500;padding-top:8px}
 .list{list-style:none;padding:0;border-top:1px solid var(--line)}
 .list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .list span{color:var(--soft)}
@@ -79,7 +81,7 @@ dialog nav p{text-align:center;font-size:15px}
 </div></header>
 <main>
 <div class="wrap">
-  <div class="hero"><button data-i="0" aria-label="بزرگ‌نمایی عکس ویترین و ورودی"><img src="front.jpg" alt="ویترین و ورودی مغازه از داخل"></button></div>
+  <div class="hero"><button data-i="0" aria-label="بزرگ‌نمایی عکس نمای بیرون"><img src="corner.jpg" alt="نمای بیرون مغازه، سر نبش"></button></div>
   <dl class="facts">
     <div><dt>متر همکف</dt><dd>۱۰۰</dd></div><div><dt>متر بالکن</dt><dd>۵۰</dd></div>
     <div><dt>دهنه</dt><dd>۶</dd></div><div><dt>نبش</dt><dd>۳</dd></div>
@@ -104,8 +106,8 @@ dialog nav p{text-align:center;font-size:15px}
 <dialog aria-label="عکس‌ها"><button class="x">بستن</button><div class="fig"><img alt=""></div><nav><button class="p">قبلی</button><p></p><button class="n">بعدی</button></nav></dialog>
 <script>
 // Add films here, e.g. {src:'1.mp4', poster:'1.jpg', title:'نمای کامل مغازه'}
-const FILMS=[];
-const PHOTOS=[['front','ویترین و ورودی'],['stairs','پله‌ی بالکن'],['hall','فضای همکف'],['cabinets','کمدهای دیواری'],['meters','کنتور برق سه‌فاز و تک‌فاز'],['panel','تابلو برق و کنتور گاز']];
+const FILMS=[{src:'film1.mp4',poster:'film1.jpg',title:'همکف'},{src:'film2.mp4',poster:'film2.jpg',title:'بالکن'}];
+const PHOTOS=[['corner','نمای بیرون، سر نبش'],['side','نمای کناری و ورودی'],['hall2','فضای همکف'],['front','ویترین از داخل'],['stairs','پله‌ی بالکن'],['room','انتهای همکف'],['cabinets','کمدهای دیواری'],['meters','کنتور برق سه‌فاز و تک‌فاز'],['panel','تابلو برق و کنتور گاز']];
 const $=s=>document.querySelector(s),fa=n=>n.toLocaleString('fa-IR');
 if(FILMS.length){$('#films').hidden=false;FILMS.forEach(f=>{const d=document.createElement('div'),v=document.createElement('video');Object.assign(v,{src:f.src,poster:f.poster,controls:true,preload:'none',playsInline:true});v.setAttribute('aria-label',f.title);const p=document.createElement('p');p.textContent=f.title;d.append(v,p);$('.films').append(d)})}
 PHOTOS.forEach(([f,t],i)=>{if(!i)return;const b=document.createElement('button');b.dataset.i=i;b.innerHTML=`<img src="${f}.jpg" alt="${t}" ${i>1?'loading="lazy"':''}><span>${t}</span>`;$('.rail').append(b)});
