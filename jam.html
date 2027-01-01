@@ -9,11 +9,12 @@
 <meta property="og:description" content="شریعتی، بالاتر از ظفر، نبش جم">
 <meta property="og:image" content="https://aghaye-tejari.github.io/jam-hero.jpg">
 <meta name="theme-color" content="#ffd200">
+<link rel="preload" href="vazir-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="logo.svg">
 <style>
-@font-face{font-family:Vazir;font-weight:400;src:url(vazir.ttf);font-display:swap}
-@font-face{font-family:Vazir;font-weight:500;src:url(vazir-medium.ttf);font-display:swap}
-@font-face{font-family:Vazir;font-weight:700;src:url(vazir-bold.ttf);font-display:swap}
+@font-face{font-family:Vazir;font-weight:400;src:url(vazir.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Vazir;font-weight:500;src:url(vazir-medium.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Vazir;font-weight:700;src:url(vazir-bold.woff2) format("woff2");font-display:swap}
 :root{--navy:#00103f;--yellow:#ffd200;--line:#d5d9e4;--soft:#4a5676}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -77,7 +78,7 @@ dialog nav p{text-align:center;font-size:15px}
 </head>
 <body>
 <header>
-  <button class="photo" data-i="0" aria-label="بزرگ‌نمایی عکس نمای ساختمان"><img src="jam-hero.jpg" alt="نمای بیرون ساختمان، شریعتی نبش جم"></button>
+  <button class="photo" data-i="0" aria-label="بزرگ‌نمایی عکس نمای ساختمان"><img fetchpriority="high" src="jam-hero.webp" alt="نمای بیرون ساختمان، شریعتی نبش جم"></button>
   <div class="top"><div class="wrap brand"><span><img src="logo.svg" alt="لوگوی آقای تجاری"></span><p><small>مجری انحصاری اجاره این ملک</small><b>آقای تجاری</b></p></div></div>
   <div class="panel"><div class="wrap"><h1>اجاره ملک تجاری</h1><p class="addr">شریعتی، بالاتر از ظفر، نبش جم</p></div></div>
 </header>
@@ -107,13 +108,13 @@ dialog nav p{text-align:center;font-size:15px}
 <div class="bar"><div><a class="call" href="tel:+989002440244">تماس با ما</a><a class="way" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.7662421,51.4424058">مسیر</a></div></div>
 <dialog aria-label="عکس‌ها"><button class="x">بستن</button><div class="fig"><img alt=""></div><nav><button class="p">قبلی</button><p></p><button class="n">بعدی</button></nav></dialog>
 <script>
-const FILMS=[{src:'jam-film1.mp4',poster:'jam-film1.jpg',title:'همکف'},{src:'jam-film2.mp4',poster:'jam-film2.jpg',title:'طبقه اول'}];
+const FILMS=[{src:'jam-film1.mp4',poster:'jam-film1.webp',title:'همکف'},{src:'jam-film2.mp4',poster:'jam-film2.webp',title:'طبقه اول'}];
 const PHOTOS=[['jam-hero','نمای ساختمان'],['jam-corner','ورودی، سر نبش'],['jam-fire','همکف، شومینه'],['jam-hall','فضای همکف'],['jam-wall','دیوار طرح‌دار همکف'],['jam-wood','طبقه اول'],['jam-window','پنجره‌ی سراسری طبقه اول'],['jam-floor1','طبقه اول، نورپردازی سقف']];
 const $=s=>document.querySelector(s),fa=n=>n.toLocaleString('fa-IR');
 if(FILMS.length){$('#films').hidden=false;FILMS.forEach(f=>{const d=document.createElement('div'),v=document.createElement('video');Object.assign(v,{src:f.src,poster:f.poster,controls:true,preload:'none',playsInline:true});v.setAttribute('aria-label',f.title);const p=document.createElement('p');p.textContent=f.title;d.append(v,p);$('.films').append(d)})}
-PHOTOS.forEach(([f,t],i)=>{if(!i)return;const b=document.createElement('button');b.dataset.i=i;b.innerHTML=`<img src="${f}.jpg" alt="${t}" ${i>1?'loading="lazy"':''}><span>${t}</span>`;$('.rail').append(b)});
+PHOTOS.forEach(([f,t],i)=>{if(!i)return;const b=document.createElement('button');b.dataset.i=i;b.innerHTML=`<img src="${f}.webp" alt="${t}" loading="lazy" decoding="async"><span>${t}</span>`;$('.rail').append(b)});
 const D=$('dialog');let k=0;
-const show=i=>{k=(i+PHOTOS.length)%PHOTOS.length;const im=D.querySelector('img');im.src=`${PHOTOS[k][0]}.jpg`;im.alt=PHOTOS[k][1];D.querySelector('p').textContent=`${PHOTOS[k][1]} (${fa(k+1)} از ${fa(PHOTOS.length)})`};
+const show=i=>{k=(i+PHOTOS.length)%PHOTOS.length;const im=D.querySelector('img');im.src=`${PHOTOS[k][0]}.webp`;im.alt=PHOTOS[k][1];D.querySelector('p').textContent=`${PHOTOS[k][1]} (${fa(k+1)} از ${fa(PHOTOS.length)})`};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){show(+b.dataset.i);D.showModal()}});
 $('.x').onclick=()=>D.close();$('.n').onclick=()=>show(k+1);$('.p').onclick=()=>show(k-1);
 D.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(k+1);if(e.key==='ArrowRight')show(k-1)});
