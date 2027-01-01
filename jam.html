@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>اجاره ملک تجاری، شریعتی نبش جم | آقای تجاری</title>
+<meta name="description" content="اجاره ملک تجاری در شریعتی، بالاتر از ظفر، نبش جم. ۲۰۰ متر کف، ۱۰۰ متر بالکن، ۲۲۰ متر منفی یک و ۲۲۰ متر طبقه اول.">
+<meta property="og:title" content="اجاره ملک تجاری">
+<meta property="og:description" content="شریعتی، بالاتر از ظفر، نبش جم">
+<meta property="og:image" content="https://aghaye-tejari.github.io/jam-hero.jpg">
+<meta name="theme-color" content="#ffd200">
+<link rel="icon" href="logo.svg">
+<style>
+@font-face{font-family:Vazir;font-weight:400;src:url(vazir.ttf);font-display:swap}
+@font-face{font-family:Vazir;font-weight:500;src:url(vazir-medium.ttf);font-display:swap}
+@font-face{font-family:Vazir;font-weight:700;src:url(vazir-bold.ttf);font-display:swap}
+:root{--navy:#00103f;--yellow:#ffd200;--line:#d5d9e4;--soft:#4a5676}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Vazir,Tahoma,sans-serif;color:var(--navy);background:#fff;line-height:1.8;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2cb9ea;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:relative}
+.photo{display:block;width:100%;padding:0;border:0;background:#c9d3df;cursor:zoom-in}
+.photo img{display:block;width:100%;height:clamp(330px,47svh,620px);object-fit:cover;object-position:56% 100%}
+.top{position:absolute;inset:0 0 auto;padding:18px 0 46px;background:linear-gradient(#ffffffd9,#ffffff00);pointer-events:none}
+.panel{position:relative;margin-top:-64px;background:var(--yellow);padding:44px 0 20px;clip-path:polygon(0 34px,50% 0,100% 34px,100% 100%,0 100%)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+.brand span{width:58px;height:58px;border-radius:50%;background:#fff;padding:3px;flex:none}
+.brand img{width:100%;display:block}
+.brand small{display:block;font-weight:500;font-size:14px;line-height:1.6}
+.brand b{display:block;font-size:18px;line-height:1.5}
+h1{font-size:clamp(33px,9.6vw,68px);line-height:1.45;margin:0 0 2px;font-weight:700;text-wrap:balance}
+.addr{font-size:clamp(17px,4.6vw,22px);font-weight:500;text-wrap:balance}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:2px solid var(--navy)}
+.facts div{padding:10px 0;border-top:2px solid var(--navy)}
+.facts div:nth-child(even){border-right:1px solid var(--line);padding-right:12px}
+.facts dd{font-size:clamp(28px,9vw,40px);font-weight:700;line-height:1.25}
+.facts dt{font-size:clamp(13px,3.9vw,17px);font-weight:500;white-space:nowrap}
+.facts{margin-top:22px}
+.facts div:nth-child(5){grid-column:1/-1}
+.facts div{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:6px}
+section{margin-top:52px}
+h2{font-size:25px;line-height:1.6;margin-bottom:14px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,calc((100vw - 1040px)/2)) 12px;scrollbar-width:thin}
+.rail button{flex:0 0 min(68vw,340px);scroll-snap-align:center;border:0;padding:0;background:none;cursor:zoom-in;text-align:right}
+.rail img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#e9ecf3}
+.rail span{display:block;font-size:15px;padding-top:8px;font-weight:500}
+.films{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,330px))}
+.films video{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--navy);display:block}
+.films p{font-size:15px;font-weight:500;padding-top:8px}
+.list{list-style:none;padding:0;border-top:1px solid var(--line)}
+.list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.list span{color:var(--soft)}
+.list b{font-weight:700;text-align:left}
+.contact{background:var(--navy);color:#fff;padding:40px 0;margin-top:56px}
+.contact p{font-size:17px}
+.contact .tel{display:inline-block;color:var(--yellow);font-weight:700;font-size:clamp(33px,9.8vw,60px);line-height:1.5;direction:ltr;white-space:nowrap}
+.bar{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);padding:12px 20px calc(12px + env(safe-area-inset-bottom));z-index:5}
+.bar div{max-width:1040px;margin:auto;display:flex;gap:10px}
+.bar a{min-height:56px;display:grid;place-items:center;font-weight:700;font-size:17px;border-radius:6px;white-space:nowrap}
+.bar .call{flex:1.7;background:var(--navy);color:var(--yellow)}
+.bar .way{flex:1;border:2px solid var(--navy)}
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--navy);color:#fff}
+dialog[open]{display:grid;grid-template-rows:auto 1fr auto}
+dialog img{width:100%;height:100%;object-fit:contain;min-height:0}
+dialog .x{justify-self:start;margin:10px;min-width:72px;height:48px;border:0;background:none;color:#fff;font-weight:700;cursor:pointer}
+dialog nav{display:flex;justify-content:space-between;align-items:center;padding:10px 16px calc(14px + env(safe-area-inset-bottom));gap:10px}
+dialog nav button{min-width:76px;height:48px;border:1px solid #ffffff66;border-radius:6px;background:none;color:#fff;cursor:pointer}
+dialog nav p{text-align:center;font-size:15px}
+.fig{min-height:0;overflow:hidden}
+@media(min-width:800px){.photo img{height:clamp(480px,66svh,680px);object-position:50% 92%}.facts{grid-template-columns:repeat(5,auto)}.facts div:nth-child(n+2){border-right:1px solid var(--line);padding-right:20px}.facts div:nth-child(5){grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <button class="photo" data-i="0" aria-label="بزرگ‌نمایی عکس نمای ساختمان"><img src="jam-hero.jpg" alt="نمای بیرون ساختمان، شریعتی نبش جم"></button>
+  <div class="top"><div class="wrap brand"><span><img src="logo.svg" alt="لوگوی آقای تجاری"></span><p><small>مجری انحصاری اجاره این ملک</small><b>آقای تجاری</b></p></div></div>
+  <div class="panel"><div class="wrap"><h1>اجاره ملک تجاری</h1><p class="addr">شریعتی، بالاتر از ظفر، نبش جم</p></div></div>
+</header>
+<main>
+<div class="wrap">
+  <dl class="facts">
+    <div><dt>متر کف</dt><dd>۲۰۰</dd></div><div><dt>متر بالکن</dt><dd>۱۰۰</dd></div>
+    <div><dt>متر منفی یک</dt><dd>۲۲۰</dd></div><div><dt>متر طبقه اول</dt><dd>۲۲۰</dd></div>
+    <div><dt>پارکینگ اختصاصی</dt><dd>۴۰</dd></div>
+  </dl>
+</div>
+<section id="films" hidden><div class="wrap"><h2>فیلم ملک</h2><div class="films"></div></div></section>
+<section><div class="wrap"><h2>عکس‌ها</h2></div><div class="rail"></div></section>
+<section><div class="wrap"><h2>مشخصات</h2>
+  <ul class="list">
+    <li><span>نوع واگذاری</span><b>اجاره</b></li>
+    <li><span>طبقه منفی یک</span><b>تجاری</b></li>
+    <li><span>طبقه اول</span><b>تجاری</b></li>
+    <li><span>پارکینگ</span><b>اختصاصی</b></li>
+    <li><span>نشانی</span><b>شریعتی، بالاتر از ظفر، نبش جم</b></li>
+  </ul></div></section>
+<div class="contact"><div class="wrap">
+  <p>هماهنگی و بازدید: <b>تماس با ما</b></p>
+  <a class="tel" href="tel:+989002440244">۰۹۰۰ ۲۴۴ ۰۲۴۴</a>
+</div></div>
+</main>
+<div class="bar"><div><a class="call" href="tel:+989002440244">تماس با ما</a><a class="way" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.7662421,51.4424058">مسیر</a></div></div>
+<dialog aria-label="عکس‌ها"><button class="x">بستن</button><div class="fig"><img alt=""></div><nav><button class="p">قبلی</button><p></p><button class="n">بعدی</button></nav></dialog>
+<script>
+const FILMS=[{src:'jam-film1.mp4',poster:'jam-film1.jpg',title:'همکف'},{src:'jam-film2.mp4',poster:'jam-film2.jpg',title:'طبقه اول'}];
+const PHOTOS=[['jam-hero','نمای ساختمان'],['jam-corner','ورودی، سر نبش'],['jam-fire','همکف، شومینه'],['jam-hall','فضای همکف'],['jam-wall','دیوار طرح‌دار همکف'],['jam-wood','طبقه اول'],['jam-window','پنجره‌ی سراسری طبقه اول'],['jam-floor1','طبقه اول، نورپردازی سقف']];
+const $=s=>document.querySelector(s),fa=n=>n.toLocaleString('fa-IR');
+if(FILMS.length){$('#films').hidden=false;FILMS.forEach(f=>{const d=document.createElement('div'),v=document.createElement('video');Object.assign(v,{src:f.src,poster:f.poster,controls:true,preload:'none',playsInline:true});v.setAttribute('aria-label',f.title);const p=document.createElement('p');p.textContent=f.title;d.append(v,p);$('.films').append(d)})}
+PHOTOS.forEach(([f,t],i)=>{if(!i)return;const b=document.createElement('button');b.dataset.i=i;b.innerHTML=`<img src="${f}.jpg" alt="${t}" ${i>1?'loading="lazy"':''}><span>${t}</span>`;$('.rail').append(b)});
+const D=$('dialog');let k=0;
+const show=i=>{k=(i+PHOTOS.length)%PHOTOS.length;const im=D.querySelector('img');im.src=`${PHOTOS[k][0]}.jpg`;im.alt=PHOTOS[k][1];D.querySelector('p').textContent=`${PHOTOS[k][1]} (${fa(k+1)} از ${fa(PHOTOS.length)})`};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){show(+b.dataset.i);D.showModal()}});
+$('.x').onclick=()=>D.close();$('.n').onclick=()=>show(k+1);$('.p').onclick=()=>show(k-1);
+D.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(k+1);if(e.key==='ArrowRight')show(k-1)});
+let x0;D.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});D.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(k+(d>0?1:-1))});
+</script>
+</body></html>
